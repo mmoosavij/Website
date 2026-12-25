@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>مدیریت خبرها | صدا دوربین باشگاه</title>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<body class="admin">
+<header><div class="wrap mast"><a class="brand" href="/" aria-label="صدا دوربین باشگاه"><img src="/assets/brand.svg" alt="" width="130" height="44"><span>صدا، دوربین، باشگاه</span></a><strong>مدیریت خبرها</strong><div class="tools"><a href="/">مشاهده سایت</a><button id="theme" data-icon="moon" aria-label="حالت شب"></button><button id="logout" hidden>خروج</button></div></div></header>
+<main class="wrap">
+<form id="login" hidden>
+<h2>ورود به مدیریت خبرها</h2>
+<label>کد مدیر را از پنجره سرور وارد کنید.<input type="password" dir="ltr" required autocomplete="off"></label>
+<button class="primary">ورود</button>
+</form>
+<p id="status" role="status"></p>
+<section id="dashboard" hidden>
+<div class="heading"><h2>همه خبرها</h2><span></span><button id="publish" class="primary">＋ ثبت خبر</button></div>
+<div id="items"></div>
+</section>
+</main>
+<dialog><div class="bar"><strong id="label"></strong><button data-icon="close" id="close" aria-label="بستن"></button></div><div id="panel"></div></dialog>
+<template id="editor">
+<form id="storyForm">
+<div class="intro"></div>
+<label>عنوان خبر<input name="title" required maxlength="150" placeholder="عنوان خبر را بنویسید"></label>
+<label>بخش<select name="category"></select></label>
+<label>متن خبر<textarea name="body" required maxlength="20000" rows="6" placeholder="متن کامل خبر را اینجا وارد کنید"></textarea></label>
+<label class="upload">تصویر خبر (اختیاری)<input type="file" accept="image/jpeg,image/png,image/webp" id="file"></label>
+<div id="picture"></div>
+<div class="checks"><label><input name="featured" type="checkbox"> برگزیده</label><label><input name="urgent" type="checkbox"> خبر فوری</label></div>
+<div id="preview"></div>
+<div role="alert" id="error"></div>
+<div class="actions"><button class="primary" type="submit">انتشار خبر</button><button type="button" id="review">پیش‌نمایش</button></div>
+</form>
+</template>
+<script src="/shared.js"></script>
+<script src="/admin.js"></script>
+</body></html>

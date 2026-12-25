@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 44" fill="white">
+ <g transform="translate(9 0)">
+  <path d="M3 14C0 10 5 7 6 6Q5 10 8 10Q7 5 14 2Q11 7 16 9Q14 5 24 1Q20 5 24 10Q24 7 28 6C26 10 34 10 32 14Z"/>
+  <g fill="none" stroke="white" stroke-width=".8">
+   <circle cx="6" cy="20" r="5.6"/><circle cx="11.5" cy="20" r="5.6"/><circle cx="17" cy="20" r="5.6"/><circle cx="22.5" cy="20" r="5.6"/><circle cx="28" cy="20" r="5.6"/>
+  </g>
+  <path d="M0 26Q8 29 12 26Q15 25 17 28Q19 25 22 26Q26 29 34 26L30 30Q20 27 17 32Q14 27 4 30Z"/>
+  <path d="M4 31Q14 28 17 33Q20 28 30 31Q19 30 18 37H16Q15 30 4 31Z"/>
+ </g>
+ <path fill-rule="evenodd" d="M55 12.5h19q2.5 0 2.5 2.5v3.5l6-3.5v14l-6-3.5v3.4q0 2.5-2.5 2.5H55q-2.5 0-2.5-2.5V15q0-2.5 2.5-2.5ZM61.5 19a2.6 2.6 0 1 0-5.2 0 2.6 2.6 0 1 0 5.2 0Z"/>
+ <rect x="101" y="3.5" width="11" height="21.5" rx="5.5"/>
+ <path d="M98 17v2a8.5 8.5 0 0 0 17 0v-2m-8.5 10.5V35m-4.5 0h9" fill="none" stroke="white" stroke-width="1.45" stroke-linecap="round"/>
+ <path stroke="white" d="M0 43.3h130"/>
+</svg>
